@@ -5,33 +5,63 @@ const bookingForm = document.querySelector("#booking-form");
 const formNote = document.querySelector("#form-note");
 const revealItems = document.querySelectorAll(".reveal");
 
-navToggle.addEventListener("click", () => {
-  const isOpen = primaryNav.classList.toggle("is-open");
-  document.body.classList.toggle("nav-open", isOpen);
-  navToggle.setAttribute("aria-expanded", String(isOpen));
-});
+const closeNav = () => {
+  if (!navToggle || !primaryNav) {
+    return;
+  }
 
-navLinks.forEach((link) => {
-  link.addEventListener("click", () => {
-    primaryNav.classList.remove("is-open");
-    document.body.classList.remove("nav-open");
-    navToggle.setAttribute("aria-expanded", "false");
+  primaryNav.classList.remove("is-open");
+  document.body.classList.remove("nav-open");
+  navToggle.setAttribute("aria-expanded", "false");
+};
+
+if (navToggle && primaryNav) {
+  navToggle.addEventListener("click", () => {
+    const isOpen = primaryNav.classList.toggle("is-open");
+    document.body.classList.toggle("nav-open", isOpen);
+    navToggle.setAttribute("aria-expanded", String(isOpen));
   });
-});
 
-bookingForm.addEventListener("submit", (event) => {
-  event.preventDefault();
+  document.addEventListener("click", (event) => {
+    if (!primaryNav.classList.contains("is-open")) {
+      return;
+    }
 
-  const data = new FormData(bookingForm);
-  const name = data.get("name") || "Klient";
-  const service = data.get("service") || "wybrana usługa";
-  const stylist = data.get("stylist") || "wybrany fryzjer";
-  const date = data.get("date") || "wybrany dzień";
-  const time = data.get("time") || "wybrana godzina";
+    const clickedInsideNav = primaryNav.contains(event.target);
+    const clickedToggle = navToggle.contains(event.target);
 
-  formNote.textContent = `${name}, przykładowa rezerwacja: ${service}, ${stylist}, ${date} o ${time}. Przypomnienia SMS i WhatsApp są pokazane tylko wizualnie.`;
-  bookingForm.classList.add("submitted");
-});
+    if (!clickedInsideNav && !clickedToggle) {
+      closeNav();
+    }
+  });
+
+  document.addEventListener("keydown", (event) => {
+    if (event.key === "Escape" && primaryNav.classList.contains("is-open")) {
+      closeNav();
+      navToggle.focus();
+    }
+  });
+
+  navLinks.forEach((link) => {
+    link.addEventListener("click", closeNav);
+  });
+}
+
+if (bookingForm && formNote) {
+  bookingForm.addEventListener("submit", (event) => {
+    event.preventDefault();
+
+    const data = new FormData(bookingForm);
+    const name = data.get("name") || "Klient";
+    const service = data.get("service") || "wybrana usługa";
+    const stylist = data.get("stylist") || "wybrany fryzjer";
+    const date = data.get("date") || "wybrany dzień";
+    const time = data.get("time") || "wybrana godzina";
+
+    formNote.textContent = `${name}, przykładowa rezerwacja: ${service}, ${stylist}, ${date} o ${time}. Przypomnienia SMS i WhatsApp są pokazane tylko wizualnie.`;
+    bookingForm.classList.add("submitted");
+  });
+}
 
 const revealVisibleItems = () => {
   revealItems.forEach((item) => item.classList.add("is-visible"));

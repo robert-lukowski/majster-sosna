@@ -1,6 +1,6 @@
-# Majster Sosna
+# BARBER MAJSTER SOSNA
 
-Statyczny prototyp landing page dla salonu fryzjerskiego **Majster Sosna**. Strona jest przygotowana wyłącznie w HTML, CSS i vanilla JavaScript, bez backendu oraz bez prawdziwych integracji SMS, WhatsApp lub płatności.
+Statyczny prototyp landing page dla salonu fryzjerskiego **BARBER MAJSTER SOSNA**. Strona jest przygotowana wyłącznie w HTML, CSS i vanilla JavaScript, bez backendu oraz bez prawdziwych integracji SMS, WhatsApp lub płatności.
 
 ## Pliki
 
