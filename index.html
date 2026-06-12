@@ -1,0 +1,302 @@
+<!DOCTYPE html>
+<html lang="pl">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Majster Sosna - nowoczesny salon fryzjerski z wizualnym prototypem rezerwacji online."
+    />
+    <title>Majster Sosna | Salon fryzjerski</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <a class="brand" href="#start" aria-label="Majster Sosna - strona główna">
+        <span class="brand-mark">MS</span>
+        <span>Majster Sosna</span>
+      </a>
+
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="primary-nav">
+        <span class="sr-only">Otwórz menu</span>
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+
+      <nav class="primary-nav" id="primary-nav" aria-label="Główna nawigacja">
+        <a href="#uslugi">Usługi</a>
+        <a href="#zespol">Zespół</a>
+        <a href="#terminy">Terminy</a>
+        <a href="#kontakt">Kontakt</a>
+      </nav>
+    </header>
+
+    <main>
+      <section class="hero" id="start" aria-labelledby="hero-title">
+        <div class="hero-media" aria-hidden="true"></div>
+        <div class="hero-overlay"></div>
+        <div class="hero-content reveal">
+          <p class="eyebrow">Premium hair studio w rytmie Twojego dnia</p>
+          <h1 id="hero-title">Majster Sosna</h1>
+          <p class="hero-headline">Twój styl. Twój termin. Bez zbędnego czekania.</p>
+          <p class="hero-copy">
+            Eleganckie strzyżenia, koloryzacje i pielęgnacja brody w salonie, który szanuje czas
+            klientów. Ten projekt pokazuje wizualny system rezerwacji bez backendu i integracji.
+          </p>
+          <div class="hero-actions">
+            <a class="button button-primary" href="#rezerwacja">Umów wizytę</a>
+            <a class="button button-secondary" href="#uslugi">Zobacz usługi</a>
+          </div>
+        </div>
+      </section>
+
+      <section class="section services" id="uslugi" aria-labelledby="services-title">
+        <div class="section-heading reveal">
+          <p class="eyebrow">Menu salonu</p>
+          <h2 id="services-title">Usługi dopasowane do planu dnia</h2>
+          <p>
+            Krótka lista najczęściej wybieranych wizyt. Ceny i czasy są przykładowe, przygotowane
+            wyłącznie na potrzeby prototypu.
+          </p>
+        </div>
+        <div class="service-grid">
+          <article class="service-card reveal">
+            <span>01</span>
+            <h3>Strzyżenie męskie</h3>
+            <p>Precyzyjne cięcie, mycie i szybkie ułożenie.</p>
+            <strong>od 90 zł</strong>
+          </article>
+          <article class="service-card reveal">
+            <span>02</span>
+            <h3>Strzyżenie damskie</h3>
+            <p>Konsultacja, cięcie i modelowanie z wykończeniem.</p>
+            <strong>od 150 zł</strong>
+          </article>
+          <article class="service-card reveal">
+            <span>03</span>
+            <h3>Koloryzacja</h3>
+            <p>Tonowanie, odświeżenie koloru lub pełna metamorfoza.</p>
+            <strong>od 260 zł</strong>
+          </article>
+          <article class="service-card reveal">
+            <span>04</span>
+            <h3>Stylizacja brody</h3>
+            <p>Kontur, pielęgnacja i eleganckie wykończenie.</p>
+            <strong>od 70 zł</strong>
+          </article>
+          <article class="service-card reveal">
+            <span>05</span>
+            <h3>Modelowanie</h3>
+            <p>Stylizacja przed spotkaniem, wydarzeniem lub sesją.</p>
+            <strong>od 110 zł</strong>
+          </article>
+          <article class="service-card reveal">
+            <span>06</span>
+            <h3>Konsultacja</h3>
+            <p>Plan fryzury, pielęgnacji i terminu kolejnej wizyty.</p>
+            <strong>bezpłatnie</strong>
+          </article>
+        </div>
+      </section>
+
+      <section class="section team" id="zespol" aria-labelledby="team-title">
+        <div class="section-heading reveal">
+          <p class="eyebrow">Ludzie od detalu</p>
+          <h2 id="team-title">Zespół Majster Sosna</h2>
+          <p>Cztery przykładowe profile pracowników pokazują, jak może wyglądać prezentacja grafiku.</p>
+        </div>
+        <div class="team-grid">
+          <article class="team-card reveal">
+            <div class="avatar">AK</div>
+            <h3>Anna Kowal</h3>
+            <p>Koloryzacja i pielęgnacja</p>
+          </article>
+          <article class="team-card reveal">
+            <div class="avatar">MP</div>
+            <h3>Marek Przybył</h3>
+            <p>Strzyżenia męskie i broda</p>
+          </article>
+          <article class="team-card reveal">
+            <div class="avatar">LN</div>
+            <h3>Lena Nowak</h3>
+            <p>Modelowanie i cięcia damskie</p>
+          </article>
+          <article class="team-card reveal">
+            <div class="avatar">JS</div>
+            <h3>Jan Sosna</h3>
+            <p>Konsultacje i metamorfozy</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="section booking-section" id="rezerwacja" aria-labelledby="booking-title">
+        <div class="booking-layout">
+          <div class="booking-copy reveal">
+            <p class="eyebrow">Prototyp rezerwacji</p>
+            <h2 id="booking-title">Wybierz usługę, osobę i preferowany termin</h2>
+            <p>
+              Formularz jest wizualny. Nie wysyła danych, nie pobiera płatności i nie tworzy realnych
+              powiadomień SMS ani WhatsApp.
+            </p>
+            <div class="reminder-box">
+              <div>
+                <strong>Przypomnienia SMS</strong>
+                <span>Przykładowe potwierdzenie dzień przed wizytą.</span>
+              </div>
+              <div>
+                <strong>WhatsApp</strong>
+                <span>Mockup szybkiego komunikatu z godziną i usługą.</span>
+              </div>
+            </div>
+          </div>
+
+          <form class="booking-form reveal" id="booking-form">
+            <label>
+              Imię
+              <input type="text" name="name" placeholder="Np. Katarzyna" required />
+            </label>
+            <label>
+              Usługa
+              <select name="service" required>
+                <option value="">Wybierz usługę</option>
+                <option>Strzyżenie męskie</option>
+                <option>Strzyżenie damskie</option>
+                <option>Koloryzacja</option>
+                <option>Stylizacja brody</option>
+                <option>Modelowanie</option>
+                <option>Konsultacja</option>
+              </select>
+            </label>
+            <label>
+              Fryzjer
+              <select name="stylist" required>
+                <option value="">Wybierz osobę</option>
+                <option>Anna Kowal</option>
+                <option>Marek Przybył</option>
+                <option>Lena Nowak</option>
+                <option>Jan Sosna</option>
+              </select>
+            </label>
+            <div class="form-row">
+              <label>
+                Data
+                <input type="date" name="date" required />
+              </label>
+              <label>
+                Godzina
+                <input type="time" name="time" required />
+              </label>
+            </div>
+            <fieldset>
+              <legend>Przypomnienie</legend>
+              <label class="check">
+                <input type="checkbox" checked />
+                <span>SMS</span>
+              </label>
+              <label class="check">
+                <input type="checkbox" checked />
+                <span>WhatsApp</span>
+              </label>
+            </fieldset>
+            <button class="button button-primary" type="submit">Pokaż podsumowanie</button>
+            <p class="form-note" id="form-note" role="status">
+              Po wysłaniu zobaczysz przykładowe podsumowanie rezerwacji.
+            </p>
+          </form>
+        </div>
+      </section>
+
+      <section class="section calendar-section" id="terminy" aria-labelledby="calendar-title">
+        <div class="section-heading reveal">
+          <p class="eyebrow">Tydzień w salonie</p>
+          <h2 id="calendar-title">Mockup kalendarza dla 4 pracowników</h2>
+          <p>Dane są przykładowe i służą tylko do pokazania układu terminarza.</p>
+        </div>
+        <div class="calendar-wrap reveal" aria-label="Przykładowy kalendarz tygodniowy">
+          <div class="calendar-grid">
+            <div class="calendar-cell calendar-head">Osoba</div>
+            <div class="calendar-cell calendar-head">Pon</div>
+            <div class="calendar-cell calendar-head">Wt</div>
+            <div class="calendar-cell calendar-head">Śr</div>
+            <div class="calendar-cell calendar-head">Czw</div>
+            <div class="calendar-cell calendar-head">Pt</div>
+            <div class="calendar-cell employee">Anna</div>
+            <div class="calendar-cell busy">09:00 Kolor</div>
+            <div class="calendar-cell free">12:30 wolne</div>
+            <div class="calendar-cell busy">15:00 Cięcie</div>
+            <div class="calendar-cell free">10:00 wolne</div>
+            <div class="calendar-cell busy">14:30 Toner</div>
+            <div class="calendar-cell employee">Marek</div>
+            <div class="calendar-cell busy">11:00 Broda</div>
+            <div class="calendar-cell busy">13:00 Męskie</div>
+            <div class="calendar-cell free">16:00 wolne</div>
+            <div class="calendar-cell busy">12:00 Broda</div>
+            <div class="calendar-cell free">09:30 wolne</div>
+            <div class="calendar-cell employee">Lena</div>
+            <div class="calendar-cell free">10:30 wolne</div>
+            <div class="calendar-cell busy">14:00 Model.</div>
+            <div class="calendar-cell busy">11:30 Damskie</div>
+            <div class="calendar-cell free">15:30 wolne</div>
+            <div class="calendar-cell busy">13:30 Fale</div>
+            <div class="calendar-cell employee">Jan</div>
+            <div class="calendar-cell busy">12:00 Konsult.</div>
+            <div class="calendar-cell free">09:00 wolne</div>
+            <div class="calendar-cell free">13:00 wolne</div>
+            <div class="calendar-cell busy">16:30 Metamor.</div>
+            <div class="calendar-cell busy">10:30 Cięcie</div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section benefits" aria-labelledby="benefits-title">
+        <div class="section-heading reveal">
+          <p class="eyebrow">Dlaczego warto</p>
+          <h2 id="benefits-title">Mniej chaosu, więcej komfortu</h2>
+        </div>
+        <div class="benefit-list">
+          <div class="benefit reveal">
+            <span></span>
+            <h3>Przejrzyste terminy</h3>
+            <p>Klient od razu widzi, kto i kiedy może przyjąć wizytę.</p>
+          </div>
+          <div class="benefit reveal">
+            <span></span>
+            <h3>Elegancki kontakt</h3>
+            <p>Przykładowe przypomnienia porządkują komunikację przed wizytą.</p>
+          </div>
+          <div class="benefit reveal">
+            <span></span>
+            <h3>Mobilny układ</h3>
+            <p>Strona wygodnie skaluje się na telefonach, tabletach i desktopie.</p>
+          </div>
+        </div>
+      </section>
+
+      <section class="section contact" id="kontakt" aria-labelledby="contact-title">
+        <div class="contact-panel reveal">
+          <div>
+            <p class="eyebrow">Kontakt</p>
+            <h2 id="contact-title">Majster Sosna</h2>
+            <p>ul. Leśna 12, 00-001 Warszawa</p>
+            <p>tel. +48 500 000 000</p>
+            <p>kontakt@majstersosna.example</p>
+          </div>
+          <div class="hours">
+            <h3>Godziny otwarcia</h3>
+            <p>Pon-Pt: 9:00-19:00</p>
+            <p>Sobota: 9:00-15:00</p>
+            <p>Niedziela: zamknięte</p>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <p>© 2026 Majster Sosna. Wizualny prototyp strony salonu fryzjerskiego.</p>
+      <a href="#start">Powrót na górę</a>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
